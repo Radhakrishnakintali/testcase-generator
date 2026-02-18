@@ -1,0 +1,348 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.panels-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.panel {
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+}
+
+.upload-panel {
+  border-color: #4CAF50;
+  min-height: 300px;
+}
+
+.editor-panel {
+  border-color: #2196F3;
+  min-height: 500px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  color: #333;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.panel-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Input Section Styles */
+.input-section {
+  margin-bottom: 20px;
+}
+
+.component-name-input {
+  margin-bottom: 15px;
+}
+
+.component-name-input label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.component-name-field {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.component-name-field:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.test-options h4 {
+  margin: 10px 0 8px 0;
+  color: #333;
+  font-size: 14px;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.options-grid select {
+  padding: 8px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 13px;
+  background-color: white;
+  transition: border-color 0.3s;
+}
+
+.options-grid select:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.component-code-section {
+  margin: 20px 0;
+}
+
+.component-code-section h4 {
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 14px;
+}
+
+.component-code-input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.4;
+  resize: vertical;
+  background-color: #fafafa;
+  transition: border-color 0.3s;
+}
+
+.component-code-input:focus {
+  outline: none;
+  border-color: #4CAF50;
+  background-color: white;
+}
+
+.generate-btn {
+  width: 100%;
+  padding: 12px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 15px;
+}
+
+.generate-btn:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.generate-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.test-info {
+  font-size: 12px;
+  color: #666;
+  margin-left: auto;
+}
+
+.test-status {
+  color: #4CAF50;
+  font-weight: bold;
+}
+/* Upload Panel Styles */
+.upload-area {
+  border: 2px dashed #4CAF50;
+  border-radius: 8px;
+  padding: 30px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #f8fff8;
+}
+
+.upload-area:hover {
+  border-color: #45a049;
+  background-color: #f0fff0;
+}
+
+.upload-content {
+  text-align: center;
+}
+
+.upload-placeholder p {
+  margin: 10px 0;
+  color: #666;
+}
+
+.uploaded-file {
+  color: #4CAF50;
+}
+
+.uploaded-file p {
+  margin: 5px 0;
+}
+
+.figma-section {
+  margin-top: 20px;
+}
+
+.figma-section h3 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.figma-input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.figma-input:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.figma-preview {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #e8f5e8;
+  border-radius: 5px;
+  color: #2e7d32;
+  font-size: 14px;
+  word-break: break-all;
+}
+
+/* Editor Panel Styles */
+.editor-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.copy-btn, .clear-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.copy-btn {
+  background-color: #2196F3;
+  color: white;
+}
+
+.copy-btn:hover {
+  background-color: #1976D2;
+}
+
+.clear-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.clear-btn:hover {
+  background-color: #d32f2f;
+}
+
+.code-editor {
+  flex: 1;
+  width: 100%;
+  min-height: 350px;
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  resize: vertical;
+  background-color: #fafafa;
+  transition: border-color 0.3s;
+}
+
+.code-editor:focus {
+  outline: none;
+  border-color: #2196F3;
+  background-color: white;
+}
+
+.editor-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding: 8px 0;
+  border-top: 1px solid #eee;
+  font-size: 12px;
+  color: #666;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .panels-container {
+    padding: 10px;
+  }
+  
+  .panel {
+    padding: 15px;
+  }
+  
+  .upload-area {
+    padding: 20px;
+  }
+  
+  .code-editor {
+    min-height: 250px;
+  }
+}
